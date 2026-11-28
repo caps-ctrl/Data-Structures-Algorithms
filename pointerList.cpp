@@ -1,6 +1,4 @@
-//Marcel Gusiew
-//60036
-//algo2
+
 #include <iostream>
 #include <random>
 #include <iomanip>

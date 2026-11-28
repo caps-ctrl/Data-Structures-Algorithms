@@ -1,6 +1,4 @@
-//Marcel Gusiew
-//60036
-//ALGO2 IS1 232 LAB02
+
 #include <iostream>
 #include <chrono>
 #include <thread>
